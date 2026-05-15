@@ -1,0 +1,107 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1e1e2f;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    background-color: #4e73df;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #2e59d9;
+    transform: scale(1.05);
+}
+
+#maze {
+    display: grid;
+    grid-template-columns: repeat(10, 50px);
+    gap: 3px;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+/* Wall */
+.wall {
+    background-color: #111;
+}
+
+/* Normal path */
+.path {
+    background-color: #dfe6e9;
+}
+
+/* Start */
+.start {
+    background-color: #00b894;
+}
+
+/* End */
+.end {
+    background-color: #d63031;
+}
+
+/* Visited node */
+.visited {
+    background-color: #74b9ff;
+}
+
+/* Final shortest path */
+.shortest {
+    background-color: #ffeaa7;
+}
+
+#status {
+    margin-top: 25px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.container {
+    background-color: #2d3436;
+    padding: 30px;
+    border-radius: 20px;
+    width: fit-content;
+    margin: auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.cell {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 28px;
+}
+
+.player {
+    transform: scaleX(-1);
+}
